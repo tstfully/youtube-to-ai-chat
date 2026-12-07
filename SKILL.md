@@ -57,10 +57,10 @@ node "${CLAUDE_SKILL_DIR}/scripts/fetch-transcript.mjs" "<youtube-url>" > /tmp/y
 **If there's no key and no transcript**, don't stop. Say:
 
 > 🔑 I need the video's transcript first. Two easy options:
-> 1. **Fastest, no signup:** open https://www.youtubetranscript.dev/tools/transcript, paste the link, click copy, and paste the transcript here.
-> 2. **Set it and forget it:** get a free API key at https://youtubetranscript.dev (Dashboard → API Keys; 10 free videos a month, no card) and save it as an environment variable named `YOUTUBETRANSCRIPT_API_KEY`. I can walk you through it, but please type the key in yourself, not in this chat. 🔒
+> 1. **Fastest, no signup:** open https://www.youtubetranscript.dev/free-tools/transcript, paste the link, click copy, and paste the transcript here.
+> 2. **Set it and forget it:** get a free API key at https://www.youtubetranscript.dev/ (Dashboard → API Keys; 10 free videos a month, no card) and save it as an environment variable named `YOUTUBETRANSCRIPT_API_KEY`. I can walk you through it, but please type the key in yourself, not in this chat. 🔒
 >
-> Or skip all of this and use the free [Chat with Video tool](https://www.youtubetranscript.dev/tools/chat) right in your browser.
+> Or skip all of this and use the free [Chat with Video tool](https://www.youtubetranscript.dev/free-tools/chat) right in your browser.
 
 **Never ask the user to paste any API key into the chat.** If the video has no captions, the API may need AI audio transcription, which costs more credits: **ask before spending them.**
 

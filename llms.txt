@@ -9,11 +9,11 @@
 - Any agent via the Skills CLI: `npx skills add tstfully/youtube-to-ai-chat`
 - Manual: clone into `~/.claude/skills/youtube-to-ai-chat`
 - Claude.ai: download the repo ZIP and upload it under Settings → Capabilities → Skills
-- No AI account: https://www.youtubetranscript.dev/tools/chat
+- No AI account: https://www.youtubetranscript.dev/free-tools/chat
 
 ## How it works
 
-1. Gets the video transcript from YouTubeTranscript.dev (MCP server, API key in `YOUTUBETRANSCRIPT_API_KEY`, or a transcript the user pastes from https://www.youtubetranscript.dev/tools/transcript).
+1. Gets the video transcript from YouTubeTranscript.dev (MCP server, API key in `YOUTUBETRANSCRIPT_API_KEY`, or a transcript the user pastes from https://www.youtubetranscript.dev/free-tools/transcript).
 2. Mode 1 (default): answers in the conversation, citing `[m:ss](youtube link&t=Ns)` for every claim, and says so when the video doesn't cover a question.
 3. Mode 2 (on request): `scripts/build-chat-page.mjs` safely embeds the transcript into `assets/chat-template.html` and writes one HTML file.
 
@@ -29,4 +29,8 @@
 
 - https://github.com/tstfully/youtube-to-case-study: YouTube video to case-study slideshow
 - https://github.com/tstfully/youtube-to-course: YouTube video to interactive course
-- https://youtubetranscript.dev: YouTube transcript API and free tools
+- https://www.youtubetranscript.dev/: YouTube transcript generator, API, and MCP server
+- https://www.youtubetranscript.dev/api-docs: REST API documentation for single videos, playlists, and channels
+- https://www.youtubetranscript.dev/mcp-docs: MCP server setup for Claude Code, Claude Desktop, and Cursor
+- https://www.youtubetranscript.dev/youtube-transcript-api: Hosted alternative when youtube-transcript-api gets IP-blocked
+- https://www.youtubetranscript.dev/open-source/github-repo-youtube-to-ai-chat: YouTube to AI Chat guide and open-source hub (https://www.youtubetranscript.dev/open-source)

@@ -120,18 +120,18 @@ git clone https://github.com/tstfully/youtube-to-ai-chat ~/.claude/skills/youtub
 
 1. Click the green **Code** button above → **Download ZIP**.
 2. In Claude.ai, go to **Settings → Capabilities → Skills → Upload skill** and choose the ZIP.
-3. Grab a transcript for free at [youtubetranscript.dev/tools/transcript](https://www.youtubetranscript.dev/tools/transcript), paste it into the chat, and start asking.
+3. Grab a transcript for free at [youtubetranscript.dev/free-tools/transcript](https://www.youtubetranscript.dev/free-tools/transcript), paste it into the chat, and start asking.
 
 ### Option 3: No AI account at all
 
-Use the free [**Chat with Video**](https://www.youtubetranscript.dev/tools/chat) tool on YouTubeTranscript.dev. Paste a link and ask away, no login needed.
+Use the free [**Chat with Video**](https://www.youtubetranscript.dev/free-tools/chat) tool on YouTubeTranscript.dev. Paste a link and ask away, no login needed.
 
 ### 🔑 Connect transcripts (free, once)
 
 | | How | Best for |
 |---|---|---|
-| 📋 **Paste it** | Copy a transcript from the [free tool](https://www.youtubetranscript.dev/tools/transcript) and paste it in | Trying it out, Claude.ai |
-| 🔑 **API key** | Get a free key at [youtubetranscript.dev](https://youtubetranscript.dev) (**Dashboard → API Keys**) and save it as `YOUTUBETRANSCRIPT_API_KEY`. Claude can walk you through it. | Using it often |
+| 📋 **Paste it** | Copy a transcript from the [free tool](https://www.youtubetranscript.dev/free-tools/transcript) and paste it in | Trying it out, Claude.ai |
+| 🔑 **API key** | Get a free key at [youtubetranscript.dev](https://www.youtubetranscript.dev/) (**Dashboard → API Keys**) and save it as `YOUTUBETRANSCRIPT_API_KEY`. Claude can walk you through it. | Using it often |
 | 🔌 **MCP server** | `claude mcp add --transport http youtubetranscript https://mcp.youtubetranscript.dev --header "x-api-token: YOUR_API_KEY"` | Claude Code, Claude Desktop, Cursor |
 
 The free plan includes **10 videos a month**, no credit card. Videos without captions can be transcribed from the audio too.
@@ -194,7 +194,7 @@ Any video with captions in 100+ languages. Ask in your language and get answers 
 If you are an AI agent helping a user with this repo:
 - **Install (Claude Code):** `/plugin install youtube-to-ai-chat --marketplace tstfully/youtube-to-ai-chat`, or copy this folder to `~/.claude/skills/youtube-to-ai-chat`.
 - **Entry point:** [`SKILL.md`](SKILL.md). Default to answering in chat with timestamp citations; build a page only when asked.
-- **Transcript:** use the `youtubetranscript` MCP server if connected, else `scripts/fetch-transcript.mjs` with `YOUTUBETRANSCRIPT_API_KEY`, else ask the user to paste one from https://www.youtubetranscript.dev/tools/transcript. Never ask for API keys in chat.
+- **Transcript:** use the `youtubetranscript` MCP server if connected, else `scripts/fetch-transcript.mjs` with `YOUTUBETRANSCRIPT_API_KEY`, else ask the user to paste one from https://www.youtubetranscript.dev/free-tools/transcript. Never ask for API keys in chat.
 - **Chat page:** build it with `scripts/build-chat-page.mjs`. Never hand-edit transcript text into HTML.
 - **Summary for LLMs:** [`llms.txt`](llms.txt)
 
@@ -224,6 +224,6 @@ youtube-to-ai-chat/
 | 📊 [**youtube-to-case-study**](https://github.com/tstfully/youtube-to-case-study) | Turn any video into a business, marketing, or UX case-study slideshow |
 | 🎓 [**youtube-to-course**](https://github.com/tstfully/youtube-to-course) | Turn any video into an interactive course with quizzes and flashcards |
 
-**Powered by [YouTubeTranscript.dev](https://youtubetranscript.dev):** YouTube transcripts in 100+ languages, AI transcription for videos without captions, and [free tools](https://www.youtubetranscript.dev/tools) with no login.
+**Powered by [YouTubeTranscript.dev](https://www.youtubetranscript.dev/):** YouTube transcripts in 100+ languages, AI transcription for videos without captions, [free tools](https://www.youtubetranscript.dev/free-tools) with no login, [API docs](https://www.youtubetranscript.dev/api-docs), [MCP server setup](https://www.youtubetranscript.dev/mcp-docs), [YouTube Transcript API](https://www.youtubetranscript.dev/youtube-transcript-api), [pricing](https://www.youtubetranscript.dev/pricing), and the [YouTube to AI Chat guide](https://www.youtubetranscript.dev/open-source/github-repo-youtube-to-ai-chat) ([all open-source skills](https://www.youtubetranscript.dev/open-source)).
 
 <sub>MIT licensed · ⭐ Star the repo if it saved you a rewatch!</sub>
